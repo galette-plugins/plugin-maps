@@ -75,10 +75,8 @@ msgid "Coordinates has not been removed :("
 msgstr ""
 
 #: ../lib/GaletteMaps/Controllers/MapsController.php:371
-#, fuzzy
-#| msgid "Remove my coordinates"
 msgid "Invalid coordinates."
-msgstr "Esborra les meves coordenades"
+msgstr ""
 
 #: ../lib/GaletteMaps/Controllers/MapsController.php:376
 msgid "New coordinates has been stored!"
@@ -93,32 +91,24 @@ msgid "OpenFreeMap, light grey"
 msgstr ""
 
 #: ../lib/GaletteMaps/TileProviders.php:124
-#, fuzzy
-#| msgid "OpenStreetMap contributors"
 msgid "OpenFreeMap, colours"
-msgstr "Contribuents d'OpenStreetMap"
+msgstr ""
 
 #: ../lib/GaletteMaps/TileProviders.php:125
-#, fuzzy
-#| msgid "OpenStreetMap contributors"
 msgid "OpenStreetMap"
-msgstr "Contribuents d'OpenStreetMap"
+msgstr ""
 
 #: ../lib/GaletteMaps/TileProviders.php:126
-#, fuzzy
-#| msgid "OpenStreetMap contributors"
 msgid "OpenStreetMap France"
-msgstr "Contribuents d'OpenStreetMap"
+msgstr ""
 
 #: ../lib/GaletteMaps/TileProviders.php:127
 msgid "Humanitarian OSM Team"
 msgstr ""
 
 #: ../lib/GaletteMaps/TileProviders.php:128
-#, fuzzy
-#| msgid "OpenStreetMap contributors"
 msgid "OpenStreetMap Germany"
-msgstr "Contribuents d'OpenStreetMap"
+msgstr ""
 
 #: ../lib/GaletteMaps/TileProviders.php:129
 msgid "Esri, light grey"

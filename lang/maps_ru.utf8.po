@@ -80,10 +80,8 @@ msgid "Coordinates has not been removed :("
 msgstr "Координаты не были удалены :("
 
 #: ../lib/GaletteMaps/Controllers/MapsController.php:371
-#, fuzzy
-#| msgid "Remove my coordinates"
 msgid "Invalid coordinates."
-msgstr "Удалить мои координаты"
+msgstr ""
 
 #: ../lib/GaletteMaps/Controllers/MapsController.php:376
 msgid "New coordinates has been stored!"
@@ -98,32 +96,24 @@ msgid "OpenFreeMap, light grey"
 msgstr ""
 
 #: ../lib/GaletteMaps/TileProviders.php:124
-#, fuzzy
-#| msgid "OpenStreetMap contributors"
 msgid "OpenFreeMap, colours"
-msgstr "Соавторы OpenStreetMap"
+msgstr ""
 
 #: ../lib/GaletteMaps/TileProviders.php:125
-#, fuzzy
-#| msgid "OpenStreetMap contributors"
 msgid "OpenStreetMap"
-msgstr "Соавторы OpenStreetMap"
+msgstr ""
 
 #: ../lib/GaletteMaps/TileProviders.php:126
-#, fuzzy
-#| msgid "OpenStreetMap contributors"
 msgid "OpenStreetMap France"
-msgstr "Соавторы OpenStreetMap"
+msgstr ""
 
 #: ../lib/GaletteMaps/TileProviders.php:127
 msgid "Humanitarian OSM Team"
 msgstr ""
 
 #: ../lib/GaletteMaps/TileProviders.php:128
-#, fuzzy
-#| msgid "OpenStreetMap contributors"
 msgid "OpenStreetMap Germany"
-msgstr "Соавторы OpenStreetMap"
+msgstr ""
 
 #: ../lib/GaletteMaps/TileProviders.php:129
 msgid "Esri, light grey"
@@ -178,10 +168,8 @@ msgid "Display map in full screen"
 msgstr "Показать карту в полном экране"
 
 #: ../templates/default/common_scripts.html.twig:26
-#, fuzzy
-#| msgid "Display map in full screen"
 msgid "Exit full screen"
-msgstr "Показать карту в полном экране"
+msgstr ""
 
 #: ../templates/default/common_scripts.html.twig:33
 msgid "Search your town..."
