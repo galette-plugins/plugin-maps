@@ -17,7 +17,7 @@ First of all, download the plugin:
 * [Get latest Maps
   plugin!](https://github.com/galette-plugins/plugin-maps/releases/latest)
 * [Get Maps plugin nightly
-  build!](https://github.com/galette-plugins/plugin-maps/releases/tag/nightly)
+  build!](https://galette.eu/download/plugins/galette-plugin-maps-dev.tar.bz2)
 
 Extract the downloaded archive in Galette `plugins` directory. For example,
 under linux (replacing `{url}` and `{version}` with correct values):

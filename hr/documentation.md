@@ -15,7 +15,7 @@ Najprije preuzmite dodatak:
 * [Preuzmite najnoviji dodatak
   Maps!](https://github.com/galette-plugins/plugin-maps/releases/latest)
 * [Preuzmite noćnu razvojnu verziju dodatka
-  Maps!](https://github.com/galette-plugins/plugin-maps/releases/tag/nightly)
+  Maps!](https://galette.eu/download/plugins/galette-plugin-maps-dev.tar.bz2)
 
 Raspakirajte preuzetu arhivu u Galetteovu mapu `plugins`. Primjerice, na Linuxu
 (zamijenite `{url}` i `{version}` odgovarajućim vrijednostima):
