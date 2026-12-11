@@ -17,7 +17,7 @@ description: Member geolocation and public map
 * [Get latest Maps
   plugin!](https://github.com/galette-plugins/plugin-maps/releases/latest)
 * [Get Maps plugin nightly
-  build!](https://github.com/galette-plugins/plugin-maps/releases/tag/nightly)
+  build!](https://galette.eu/download/plugins/galette-plugin-maps-dev.tar.bz2)
 
 பதிவிறக்கம் செய்யப்பட்ட காப்பகத்தைக் கேலட் `செருகுநிரல்கள்` கோப்பகத்தில்
 பிரித்தெடுக்கவும். எடுத்துக்காட்டாக, லினக்சின் கீழ் (`{url}` மற்றும் `{version}`

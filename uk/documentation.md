@@ -16,7 +16,7 @@ description: Member geolocation and public map
 * [Get latest Maps
   plugin!](https://github.com/galette-plugins/plugin-maps/releases/latest)
 * [Get Maps plugin nightly
-  build!](https://github.com/galette-plugins/plugin-maps/releases/tag/nightly)
+  build!](https://galette.eu/download/plugins/galette-plugin-maps-dev.tar.bz2)
 
 Розпакуйте завантажений архів у каталог Galette `plugins`. Наприклад, під Linux
 (замінивши `{url}` і `{version}` на правильні значення):

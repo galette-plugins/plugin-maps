@@ -17,7 +17,7 @@ Najprej prenesite vtičnik:
 * [Pridobite najnovejši vtičnik
   Zemljevidi!](https://github.com/galette-plugins/plugin-maps/releases/latest)
 * [Pridobite nočno gradnjo vtičnika
-  Zemljevidi!](https://github.com/galette-plugins/plugin-maps/releases/tag/nightly)
+  Zemljevidi!](https://galette.eu/download/plugins/galette-plugin-maps-dev.tar.bz2)
 
 Razširite prenesen arhiv v imenik Galette `plugins`. Na primer v Linuxu
 (zamenjajte `{url}` in `{version}` s pravilnimi vrednostmi):
