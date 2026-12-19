@@ -1,76 +1,80 @@
 ---
 title: Galette Maps
-description: See where your members are, without giving away their address
+description: Voir où sont vos adhérents, sans dévoiler leur adresse
 ---
 
-A map of your association: members place themselves on it, and find out who
-lives nearby.
+La carte de votre association : les adhérents s'y placent eux-mêmes, et
+découvrent qui habite près de chez eux.
 
-![The public map of a walking club: members around the lakes, gathered under a
-number where they are close to each other](images/home/map.png)
+![La carte publique d'un club de marche : des adhérents autour des lacs,
+regroupés sous un nombre quand ils sont proches](images/home/map.png)
 
-## Who lives near me?
+## Qui habite près de chez moi ?
 
-* **Car sharing, meetings, a helping hand** One look at the map shows who is in
-  the same valley.
-* **Never crowded** Members close to each other are gathered under a number.
-  Click on it to see them one by one.
-* **Find a place** Type the name of a town, and the map goes there.
+* **Covoiturage, réunions, coups de main** Un regard sur la carte montre qui est
+  dans la même vallée.
+* **Toujours lisible** Les adhérents proches sont regroupés sous un nombre. Un
+  clic les montre un par un.
+* **Trouver un lieu** Tapez le nom d'une ville, et la carte s'y rend.
 
-![The map closer up, around three villages, with three markers and a group of
-two members](images/home/neighbours.png)
+![La carte de plus près, autour de trois villages, avec trois repères et un
+groupe de deux adhérents](images/home/neighbours.png)
 
-## Members place themselves
+## Chacun se place lui-même
 
-* **In a few clicks** Galette suggests the towns that match their address. They
-  can also search, or click on the map.
-* **Or with their phone** One button uses the position given by the browser.
-* **They can change their mind** Their position is removed as easily as it was
-  added.
+* **En quelques clics** Galette propose les villes qui correspondent à
+  l'adresse. On peut aussi chercher, ou cliquer sur la carte.
+* **Ou avec le téléphone** Un bouton utilise la position donnée par le
+  navigateur.
+* **On peut changer d'avis** La position se retire aussi facilement qu'elle
+  s'ajoute.
 
-![The position of a member on the map, with a button to remove
-it](images/home/position.png)
+![La position d'une adhérente sur la carte, avec un bouton pour la
+retirer](images/home/position.png)
 
-## Near home, not at the door
+## Près de chez soi, pas devant la porte
 
-* **You choose the precision** From 50 metres to 100 kilometres. It is about 500
-  metres unless you change it.
-* **Exact for a few people only** Staff members and administrators see the exact
-  positions, and each member sees their own.
-* **Nobody is shown by surprise** Visitors only see up-to-date members who
-  agreed to appear in public pages.
+* **Vous choisissez la précision** De 50 mètres à 100 kilomètres. Sans réglage,
+  c'est environ 500 mètres.
+* **Exacte pour quelques personnes seulement** Le personnel et les
+  administrateurs voient les positions exactes, et chaque adhérent voit la
+  sienne.
+* **Personne n'apparaît par surprise** Les visiteurs ne voient que les adhérents
+  à jour qui ont accepté de figurer dans les pages publiques.
 
-![The choice of the precision, from about 100 kilometres to the exact
-position](images/home/precision.png)
+![Le choix de la précision, d'environ 100 kilomètres à la position
+exacte](images/home/precision.png)
 
-## Free maps, no account
+## Des cartes libres, sans compte
 
 ### OpenStreetMap
 
-The maps are made from the data of OpenStreetMap, which anyone can improve.
+Les cartes viennent des données d'OpenStreetMap, que chacun peut améliorer.
 
-### Nothing to sign up for
+### Aucune inscription
 
-It works right after installation, without a key or a subscription.
+Tout fonctionne dès l'installation, sans clé ni abonnement.
 
-### Your own background
+### Votre propre fond de carte
 
-Choose another map from the list, or enter the address of your own server.
+Choisissez une autre carte dans la liste, ou indiquez l'adresse de votre
+serveur.
 
-## Coming next: built into Galette
+## Bientôt : intégré à Galette
 
-From Galette 1.4, maps are part of Galette: there is no plugin to install
-anymore.
+À partir de Galette 1.4, les cartes font partie de Galette : il n'y a plus de
+plugin à installer.
 
-* **Nothing to enter again** The positions of your members are kept when you
-  upgrade.
-* **On the member page** The map is shown next to the member's details.
-* **Centred on your area** You choose what the map shows first.
+* **Rien à ressaisir** Les positions de vos adhérents sont conservées à la mise
+  à jour.
+* **Sur la fiche de l'adhérent** La carte s'affiche à côté de ses informations.
+* **Centrée sur votre région** Vous choisissez ce que la carte montre en
+  premier.
 
-## Ready to put your members on the map?
+## Prêt à mettre vos adhérents sur la carte ?
 
-For Galette 1.3, download the plugin with the button at the top of this page. It
-is free and open source, and maintained by the Galette team.
+Pour Galette 1.3, téléchargez le plugin avec le bouton en haut de cette page. Il
+est libre et gratuit, et maintenu par l'équipe de Galette.
 
-**[Read the documentation](documentation.html)** [Ask a
+**[Lire la documentation](documentation.html)** [Poser une
 question](https://github.com/galette/galette/issues)
