@@ -40,7 +40,7 @@ msgstr ""
 #: ../lib/GaletteMaps/Controllers/MapsController.php:124
 #: ../lib/GaletteMaps/Controllers/MapsController.php:328
 msgid "Superadmin cannot be localized."
-msgstr "Le superdamin ne peut être géolocalisé."
+msgstr "Le superadmin ne peut pas être géolocalisé."
 
 #: ../lib/GaletteMaps/Controllers/MapsController.php:170
 msgid ""
@@ -253,7 +253,7 @@ msgstr "Fournisseur de fonds de carte"
 
 #: ../templates/default/maps_preferences.html.twig:38
 msgid "Vector tiles"
-msgstr "Tuiles vectorisées"
+msgstr "Tuiles vectorielles"
 
 #: ../templates/default/maps_preferences.html.twig:38
 msgid "Tick for a MapLibre style, leave unticked for classic raster tiles."
@@ -267,7 +267,7 @@ msgstr "Adresse"
 #: ../templates/default/maps_preferences.html.twig:46
 msgid "Style address for vector tiles, tiles address for raster ones, such as:"
 msgstr ""
-"Adresse du style pou rles tuiles vectorisées, addresse des tuiles pour les "
+"Adresse du style pour les tuiles vectorielles, adresse des tuiles pour les "
 "classiques, tel que :"
 
 #: ../templates/default/maps_preferences.html.twig:53
