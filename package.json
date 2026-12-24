@@ -32,6 +32,6 @@
     "leaflet.fullscreen": "^5.3.3",
     "leaflet.locatecontrol": "^0.91.0",
     "leaflet.markercluster": "^1.5.3",
-    "maplibre-gl": "^6.21.0"
+    "maplibre-gl": "^6.23.0"
   }
 }
