@@ -62,8 +62,8 @@ serveur.
 
 ## Bientôt : intégré à Galette
 
-À partir de Galette 1.4, les cartes font partie de Galette : il n'y a plus de
-plugin à installer.
+From Galette 2.0, maps are part of Galette: there is no plugin to install
+anymore.
 
 * **Rien à ressaisir** Les positions de vos adhérents sont conservées à la mise
   à jour.
