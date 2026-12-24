@@ -48,7 +48,7 @@ Choose another map from the list, or enter the address of your own server.
 
 ## Coming next: built into Galette
 
-From Galette 1.4, maps are part of Galette: there is no plugin to install anymore.
+From Galette 2.0, maps are part of Galette: there is no plugin to install anymore.
 
 * **Nothing to enter again** The positions of your members are kept when you upgrade.
 * **On the member page** The map is shown next to the member's details.
