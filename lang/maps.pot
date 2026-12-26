@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-09-30 12:06+0200\n"
+"POT-Creation-Date: 2026-12-26 10:26+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -87,39 +87,6 @@ msgstr ""
 msgid "Coordinates has not been stored :("
 msgstr ""
 
-#: ../lib/GaletteMaps/TileProviders.php:123
-msgid "OpenFreeMap, light grey"
-msgstr ""
-
-#: ../lib/GaletteMaps/TileProviders.php:124
-msgid "OpenFreeMap, colours"
-msgstr ""
-
-#: ../lib/GaletteMaps/TileProviders.php:125
-msgid "OpenStreetMap"
-msgstr ""
-
-#: ../lib/GaletteMaps/TileProviders.php:126
-msgid "OpenStreetMap France"
-msgstr ""
-
-#: ../lib/GaletteMaps/TileProviders.php:127
-msgid "Humanitarian OSM Team"
-msgstr ""
-
-#: ../lib/GaletteMaps/TileProviders.php:128
-msgid "OpenStreetMap Germany"
-msgstr ""
-
-#: ../lib/GaletteMaps/TileProviders.php:129
-msgid "Esri, light grey"
-msgstr ""
-
-#: ../lib/GaletteMaps/TileProviders.php:130
-#: ../templates/default/maps_preferences.html.twig:33
-msgid "Your own values"
-msgstr ""
-
 #: ../lib/GaletteMaps/PluginGaletteMaps.php:73
 #: ../lib/GaletteMaps/PluginGaletteMaps.php:116
 msgid "My localization"
@@ -157,6 +124,47 @@ msgstr ""
 
 #: ../lib/GaletteMaps/Precision.php:136
 msgid "Exact position"
+msgstr ""
+
+#: ../lib/GaletteMaps/TileProviders.php:123
+msgid "OpenFreeMap, light grey"
+msgstr ""
+
+#: ../lib/GaletteMaps/TileProviders.php:124
+msgid "OpenFreeMap, colours"
+msgstr ""
+
+#: ../lib/GaletteMaps/TileProviders.php:125
+msgid "OpenStreetMap"
+msgstr ""
+
+#: ../lib/GaletteMaps/TileProviders.php:126
+msgid "OpenStreetMap France"
+msgstr ""
+
+#: ../lib/GaletteMaps/TileProviders.php:127
+msgid "Humanitarian OSM Team"
+msgstr ""
+
+#: ../lib/GaletteMaps/TileProviders.php:128
+msgid "OpenStreetMap Germany"
+msgstr ""
+
+#: ../lib/GaletteMaps/TileProviders.php:129
+msgid "Esri, light grey"
+msgstr ""
+
+#: ../lib/GaletteMaps/TileProviders.php:130
+#: ../templates/default/maps_preferences.html.twig:33
+msgid "Your own values"
+msgstr ""
+
+#: ../templates/default/common_html.html.twig:16
+msgid "Member (company)"
+msgstr ""
+
+#: ../templates/default/common_html.html.twig:20
+msgid "Search result"
 msgstr ""
 
 #: ../templates/default/common_scripts.html.twig:26
@@ -297,12 +305,4 @@ msgstr ""
 #: ../templates/default/mymap.html.twig:24
 #, php-format
 msgid "In the database, town is set to: '%1$s'"
-msgstr ""
-
-#: ../templates/default/common_html.html.twig:16
-msgid "Member (company)"
-msgstr ""
-
-#: ../templates/default/common_html.html.twig:20
-msgid "Search result"
 msgstr ""
