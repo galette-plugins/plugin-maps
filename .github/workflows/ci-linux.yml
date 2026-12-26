@@ -139,8 +139,11 @@ jobs:
     services:
       # Label used to access the service container
       db:
-        # Docker Hub image
-        image: ${{ matrix.db-image }}
+        # Docker Hub image; forks get no secrets, they use the mirror of Google
+        image: ${{ github.event.pull_request.head.repo.fork && 'mirror.gcr.io/library/' || '' }}${{ matrix.db-image }}
+        credentials:
+          username: ${{ vars.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
         # Provide env variables for both mysql and pgsql
         env:
           POSTGRES_USER: galette_tests
