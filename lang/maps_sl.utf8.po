@@ -7,10 +7,10 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-09-30 12:06+0200\n"
+"POT-Creation-Date: 2026-12-26 10:26+0000\n"
 "PO-Revision-Date: 2026-12-20 08:28+0000\n"
-"Last-Translator: Johan Cwiklinski <trasher@users.noreply.hosted.weblate.org>"
-"\n"
+"Last-Translator: Johan Cwiklinski "
+"<trasher@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Slovenian <https://hosted.weblate.org/projects/galette/maps-"
 "plugin/sl/>\n"
 "Language: sl\n"
@@ -95,39 +95,6 @@ msgstr "Nove koordinate so shranjene!"
 msgid "Coordinates has not been stored :("
 msgstr "Koordinate niso shranjene :("
 
-#: ../lib/GaletteMaps/TileProviders.php:123
-msgid "OpenFreeMap, light grey"
-msgstr "OpenFreeMap, svetlo siva"
-
-#: ../lib/GaletteMaps/TileProviders.php:124
-msgid "OpenFreeMap, colours"
-msgstr "OpenFreeMap, barve"
-
-#: ../lib/GaletteMaps/TileProviders.php:125
-msgid "OpenStreetMap"
-msgstr "OpenStreetMap"
-
-#: ../lib/GaletteMaps/TileProviders.php:126
-msgid "OpenStreetMap France"
-msgstr "OpenStreetMap Francija"
-
-#: ../lib/GaletteMaps/TileProviders.php:127
-msgid "Humanitarian OSM Team"
-msgstr "Humanitarna ekipa OSM"
-
-#: ../lib/GaletteMaps/TileProviders.php:128
-msgid "OpenStreetMap Germany"
-msgstr "OpenStreetMap Nemčija"
-
-#: ../lib/GaletteMaps/TileProviders.php:129
-msgid "Esri, light grey"
-msgstr "Esri, svetlo siva"
-
-#: ../lib/GaletteMaps/TileProviders.php:130
-#: ../templates/default/maps_preferences.html.twig:33
-msgid "Your own values"
-msgstr "Vaše lastne vrednote"
-
 #: ../lib/GaletteMaps/PluginGaletteMaps.php:73
 #: ../lib/GaletteMaps/PluginGaletteMaps.php:116
 msgid "My localization"
@@ -166,6 +133,47 @@ msgstr "Približno 50 m"
 #: ../lib/GaletteMaps/Precision.php:136
 msgid "Exact position"
 msgstr "Natančen položaj"
+
+#: ../lib/GaletteMaps/TileProviders.php:123
+msgid "OpenFreeMap, light grey"
+msgstr "OpenFreeMap, svetlo siva"
+
+#: ../lib/GaletteMaps/TileProviders.php:124
+msgid "OpenFreeMap, colours"
+msgstr "OpenFreeMap, barve"
+
+#: ../lib/GaletteMaps/TileProviders.php:125
+msgid "OpenStreetMap"
+msgstr "OpenStreetMap"
+
+#: ../lib/GaletteMaps/TileProviders.php:126
+msgid "OpenStreetMap France"
+msgstr "OpenStreetMap Francija"
+
+#: ../lib/GaletteMaps/TileProviders.php:127
+msgid "Humanitarian OSM Team"
+msgstr "Humanitarna ekipa OSM"
+
+#: ../lib/GaletteMaps/TileProviders.php:128
+msgid "OpenStreetMap Germany"
+msgstr "OpenStreetMap Nemčija"
+
+#: ../lib/GaletteMaps/TileProviders.php:129
+msgid "Esri, light grey"
+msgstr "Esri, svetlo siva"
+
+#: ../lib/GaletteMaps/TileProviders.php:130
+#: ../templates/default/maps_preferences.html.twig:33
+msgid "Your own values"
+msgstr "Vaše lastne vrednote"
+
+#: ../templates/default/common_html.html.twig:16
+msgid "Member (company)"
+msgstr "Član (podjetje)"
+
+#: ../templates/default/common_html.html.twig:20
+msgid "Search result"
+msgstr "Rezultat iskanja"
 
 #: ../templates/default/common_scripts.html.twig:26
 msgid "Display map in full screen"
@@ -312,14 +320,6 @@ msgstr "Izberite svoje mesto."
 #, php-format
 msgid "In the database, town is set to: '%1$s'"
 msgstr "V podatkovni bazi je mesto nastavljeno na: '%1$s'"
-
-#: ../templates/default/common_html.html.twig:16
-msgid "Member (company)"
-msgstr "Član (podjetje)"
-
-#: ../templates/default/common_html.html.twig:20
-msgid "Search result"
-msgstr "Rezultat iskanja"
 
 #~ msgid "Something went wrong :("
 #~ msgstr "Nekaj je šlo narobe :("
