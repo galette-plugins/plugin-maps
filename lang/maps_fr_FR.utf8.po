@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: translations@galette.eu\n"
-"POT-Creation-Date: 2026-09-30 12:06+0200\n"
+"POT-Creation-Date: 2026-12-26 10:26+0000\n"
 "PO-Revision-Date: 2026-09-28 08:56+0000\n"
 "Last-Translator: Johan Cwiklinski <trasher@x-tnd.be>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/galette/maps-"
@@ -93,39 +93,6 @@ msgstr "Les nouvelles coordonnées ont été enregistrées !"
 msgid "Coordinates has not been stored :("
 msgstr "Les coordonnées n'ont pas été enregistrées :("
 
-#: ../lib/GaletteMaps/TileProviders.php:123
-msgid "OpenFreeMap, light grey"
-msgstr "OpenFreeMap, gris clair"
-
-#: ../lib/GaletteMaps/TileProviders.php:124
-msgid "OpenFreeMap, colours"
-msgstr "OpenFreeMap, couleur"
-
-#: ../lib/GaletteMaps/TileProviders.php:125
-msgid "OpenStreetMap"
-msgstr "OpenStreetMap"
-
-#: ../lib/GaletteMaps/TileProviders.php:126
-msgid "OpenStreetMap France"
-msgstr "OpenStreetMap France"
-
-#: ../lib/GaletteMaps/TileProviders.php:127
-msgid "Humanitarian OSM Team"
-msgstr "Équipe humanitaire OSM"
-
-#: ../lib/GaletteMaps/TileProviders.php:128
-msgid "OpenStreetMap Germany"
-msgstr "OpenStreetMap Allemagne"
-
-#: ../lib/GaletteMaps/TileProviders.php:129
-msgid "Esri, light grey"
-msgstr "Esri, gris clair"
-
-#: ../lib/GaletteMaps/TileProviders.php:130
-#: ../templates/default/maps_preferences.html.twig:33
-msgid "Your own values"
-msgstr "Vos propres valeurs"
-
 #: ../lib/GaletteMaps/PluginGaletteMaps.php:73
 #: ../lib/GaletteMaps/PluginGaletteMaps.php:116
 msgid "My localization"
@@ -164,6 +131,47 @@ msgstr "Environ 50 m"
 #: ../lib/GaletteMaps/Precision.php:136
 msgid "Exact position"
 msgstr "Position exacte"
+
+#: ../lib/GaletteMaps/TileProviders.php:123
+msgid "OpenFreeMap, light grey"
+msgstr "OpenFreeMap, gris clair"
+
+#: ../lib/GaletteMaps/TileProviders.php:124
+msgid "OpenFreeMap, colours"
+msgstr "OpenFreeMap, couleur"
+
+#: ../lib/GaletteMaps/TileProviders.php:125
+msgid "OpenStreetMap"
+msgstr "OpenStreetMap"
+
+#: ../lib/GaletteMaps/TileProviders.php:126
+msgid "OpenStreetMap France"
+msgstr "OpenStreetMap France"
+
+#: ../lib/GaletteMaps/TileProviders.php:127
+msgid "Humanitarian OSM Team"
+msgstr "Équipe humanitaire OSM"
+
+#: ../lib/GaletteMaps/TileProviders.php:128
+msgid "OpenStreetMap Germany"
+msgstr "OpenStreetMap Allemagne"
+
+#: ../lib/GaletteMaps/TileProviders.php:129
+msgid "Esri, light grey"
+msgstr "Esri, gris clair"
+
+#: ../lib/GaletteMaps/TileProviders.php:130
+#: ../templates/default/maps_preferences.html.twig:33
+msgid "Your own values"
+msgstr "Vos propres valeurs"
+
+#: ../templates/default/common_html.html.twig:16
+msgid "Member (company)"
+msgstr "Adhérent (personne morale)"
+
+#: ../templates/default/common_html.html.twig:20
+msgid "Search result"
+msgstr "Résultat de recherche"
 
 #: ../templates/default/common_scripts.html.twig:26
 msgid "Display map in full screen"
@@ -314,14 +322,6 @@ msgstr "Sélectionnez votre ville."
 #, php-format
 msgid "In the database, town is set to: '%1$s'"
 msgstr "Dans la base, la ville définie est « %1$s »"
-
-#: ../templates/default/common_html.html.twig:16
-msgid "Member (company)"
-msgstr "Adhérent (personne morale)"
-
-#: ../templates/default/common_html.html.twig:20
-msgid "Search result"
-msgstr "Résultat de recherche"
 
 #~ msgid "Something went wrong :("
 #~ msgstr "Quelque chose n'a pas fonctionné :("
