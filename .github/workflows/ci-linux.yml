@@ -182,7 +182,7 @@ jobs:
           docker exec ${{ job.services.db.id }} bash -c "if [[ -n \$(command -v psql) ]]; then psql --version; else if [[ -n \$(command -v mysql) ]]; then mysql --version; else mariadb --version; fi fi"
 
       - name: Build Galette
-        uses: galette/.github/actions/build-galette@main
+        uses: galette/.github/actions/build-galette@bot/fix/apt-install
         with:
           php-version: ${{ matrix.php-version }}
           galette-ref: master
